@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Todo List</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="top-bar">
+    <input type="text" id="todo-input" placeholder="Enter a new task..." />
+    <button id="submit-btn">+ Add Task</button>
+  </div>
+
+  <div class="lists-container">
+    <div class="list-box">
+      <h2>📋 Pending Tasks</h2>
+      <ul id="pending-list"></ul>
+    </div>
+    <div class="list-box completed-box">
+      <h2>✅ Completed Tasks</h2>
+      <ul id="completed-list"></ul>
+    </div>
+  </div>
+
+  <script src="model.js"></script>
+  <script src="view.js"></script>
+  <script src="controller.js"></script>
+</body>
+</html>
